@@ -2,21 +2,21 @@
 
 :root {
   color-scheme: light;
-  --ink: #102e3a;
-  --muted: #59717a;
-  --deep: #073b4c;
+  --ink: #12323b;
+  --muted: #526b73;
+  --deep: #063c4a;
   --blue: #087f8c;
-  --aqua: #22b8a7;
-  --pale: #e8f6f3;
-  --paper: #f7fbfa;
-  --line: #dce9e6;
+  --aqua: #20aa98;
+  --pale: #e4f5f1;
+  --paper: #f5faf9;
+  --line: #d4e5e1;
   --white: #fff;
-  --shadow: 0 18px 50px rgba(7, 59, 76, .10);
-  --radius: 22px;
+  --shadow: 0 22px 60px rgba(6, 60, 74, .12);
+  --radius: 20px;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--paper); color: var(--ink); font-family: "DM Sans", Arial, sans-serif; line-height: 1.65; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: "DM Sans", Arial, sans-serif; font-size: 1rem; line-height: 1.65; }
 a { color: inherit; }
 :where(a, button, input, select, textarea, [tabindex]):focus-visible {
   outline: 3px solid #075b66;
@@ -121,6 +121,7 @@ p { margin: 0 0 1rem; color: var(--muted); }
 .footer-links a { color: #c8e1e1; text-decoration: none; font-size: .9rem; }
 .footer-links a:hover { color: white; }
 @media (max-width: 800px) {
+
   .header-inner { align-items: center; padding: 1rem 0; flex-direction: row; flex-wrap: wrap; gap: .85rem; }
   .brand { margin-right: auto; }
   .nav-toggle { display: inline-flex; }
@@ -132,11 +133,14 @@ p { margin: 0 0 1rem; color: var(--muted); }
   .hero-grid, .split, .contact-layout { grid-template-columns: 1fr; }
   .hero-art { min-height: 280px; }
   .feature-grid, .project-grid, .values-grid, .team-grid, .involve-grid { grid-template-columns: repeat(2, 1fr); }
+.project-toolbar { align-items: stretch; flex-direction: column; }
+  .project-search { max-width: none; }
 }
 @media (max-width: 560px) {
+
   .container { width: min(100% - 28px, 1120px); }
   .hero { padding: 3.7rem 0 3.2rem; }
-  .hero-art { min-height: 230px; }
+  .hero-art { min-height: 250px; }
   .water-orbit { width: 225px; }
   .drop-icon { width: 78px; height: 106px; }
   .note-top { right: -7%; }
@@ -145,26 +149,20 @@ p { margin: 0 0 1rem; color: var(--muted); }
   .project-content p { min-height: 0; }
   .footer-inner { align-items: flex-start; flex-direction: column; }
   .actions .button { width: 100%; }
+.hero-art { min-height: 250px; }
+  .project-filter { display: grid; grid-template-columns: repeat(2, 1fr); }
+  .filter-button { width: 100%; }
+  .contact-form .button { justify-self: stretch; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+  .card, .button { transition: none; }
 }
 
 
 /* Water for All refresh: clearer hierarchy, livelier surfaces and useful controls */
-:root {
-  --ink: #12323b;
-  --muted: #526b73;
-  --deep: #063c4a;
-  --blue: #087f8c;
-  --aqua: #20aa98;
-  --pale: #e4f5f1;
-  --paper: #f5faf9;
-  --line: #d4e5e1;
-  --radius: 20px;
-  --shadow: 0 22px 60px rgba(6, 60, 74, .12);
-}
-body { font-size: 1rem; }
+
+
 .site-header { box-shadow: 0 4px 24px rgba(6,60,74,.045); }
 .nav-link { padding-block: .35rem; }
 .nav-link[aria-current="page"] { position: relative; }
@@ -225,19 +223,12 @@ body { font-size: 1rem; }
 .form-status { min-height: 1.4em; }
 .whatsapp-link { display: inline-flex; align-items: center; gap: .5rem; margin-top: .5rem; color: var(--blue); font-weight: 700; }
 :where(a, button, input, select, textarea):focus-visible { outline-color: #0b6470; }
-@media (max-width: 800px) {
-  .project-toolbar { align-items: stretch; flex-direction: column; }
-  .project-search { max-width: none; }
-}
-@media (max-width: 560px) {
-  .hero-art { min-height: 250px; }
-  .water-orbit { width: 225px; }
-  .project-filter { display: grid; grid-template-columns: repeat(2, 1fr); }
-  .filter-button { width: 100%; }
-  .contact-form .button { justify-self: stretch; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .card, .button { transition: none; }
-}
+
+
+
 
 .share-status { min-height: 1.5em; margin: .65rem 0 0; font-size: .92rem; }
+.email-fallback textarea { display: block; width: 100%; margin: .75rem 0; padding: .75rem; border: 1px solid #bfd4d1; border-radius: 12px; background: #fff; color: var(--ink); font: inherit; resize: vertical; }
+.email-fallback .button { cursor: pointer; }
+.fallback-note, .fallback-status { color: #d3e7e5; font-size: .9rem; }
+.fallback-status { min-height: 1.4em; }
