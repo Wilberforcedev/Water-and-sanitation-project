@@ -64,6 +64,12 @@
     <button class="button button-secondary" type="submit">Prepare email</button>
     <p class="form-note">This static site does not send or store messages. Your email app will open so you can review and send it. Keep your message brief because email app length limits vary.</p>
     <p class="form-status" role="status" aria-live="polite"></p>
+    <div class="email-fallback" data-email-fallback hidden>
+      <p class="fallback-note">If your email app did not open, copy this prepared enquiry and send it to contact@waterforall.org.</p>
+      <textarea data-prepared-message rows="8" readonly aria-label="Prepared enquiry text"></textarea>
+      <button class="button button-secondary" type="button" data-copy-enquiry>Copy prepared enquiry</button>
+      <p class="fallback-status" role="status" aria-live="polite"></p>
+    </div>
   </form>
 </div>
 </div></section>
