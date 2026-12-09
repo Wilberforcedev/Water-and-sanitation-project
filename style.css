@@ -124,12 +124,13 @@ p { margin: 0 0 1rem; color: var(--muted); }
 
   .header-inner { align-items: center; padding: 1rem 0; flex-direction: row; flex-wrap: wrap; gap: .85rem; }
   .brand { margin-right: auto; }
-  .nav-toggle { display: inline-flex; }
-  .nav { display: none; width: 100%; flex-direction: column; align-items: stretch; gap: .2rem; padding: .5rem; border: 1px solid var(--line); border-radius: 16px; background: var(--white); }
-  .nav.is-open { display: flex; }
+  html.js .nav-toggle { display: inline-flex; }
+  .nav { width: 100%; flex-direction: column; align-items: stretch; gap: .2rem; padding: .5rem; border: 1px solid var(--line); border-radius: 16px; background: var(--white); }
+  html.js .nav { display: none; }
+  html.js .nav.is-open { display: flex; }
   .nav-link { padding: .75rem .85rem; border-radius: 10px; }
   .nav-link:hover { background: var(--pale); }
-  .nav-cta { display: none; }
+  html.js .nav-cta { display: none; }
   .hero-grid, .split, .contact-layout { grid-template-columns: 1fr; }
   .hero-art { min-height: 280px; }
   .feature-grid, .project-grid, .values-grid, .team-grid, .involve-grid { grid-template-columns: repeat(2, 1fr); }
