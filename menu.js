@@ -1,5 +1,8 @@
 document.documentElement.classList.add("js");
 
+const yearLabel = document.querySelector("[data-current-year]");
+if (yearLabel) yearLabel.textContent = String(new Date().getFullYear());
+
 const menuButton = document.querySelector(".nav-toggle");
 const menu = document.querySelector("#primary-navigation");
 
