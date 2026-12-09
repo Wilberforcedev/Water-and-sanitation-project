@@ -1,3 +1,5 @@
+document.documentElement.classList.add("js");
+
 const menuButton = document.querySelector(".nav-toggle");
 const menu = document.querySelector("#primary-navigation");
 
