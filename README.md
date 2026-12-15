@@ -27,3 +27,7 @@ Before launch, confirm that the listed contact details, team members and office 
 ## Publish with GitHub Pages
 
 The site files are in the repository root. In the repository settings, open **Pages**, choose **Deploy from a branch**, then select **main** and **/(root)** as the source.
+
+## Support the developer
+
+[Donate via Telegram](https://t.me/willinh023) · Message @willinh023 for donation details.
